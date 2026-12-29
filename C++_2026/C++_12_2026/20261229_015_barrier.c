@@ -1,0 +1,12 @@
+// Synchronizing thread groups
+
+
+
+/*
+
+
+Output:
+
+
+*/
+

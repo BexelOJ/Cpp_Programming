@@ -1,0 +1,12 @@
+// Synchronization problem
+
+
+
+/*
+
+
+Output:
+
+
+*/
+

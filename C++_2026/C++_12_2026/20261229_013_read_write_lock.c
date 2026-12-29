@@ -1,0 +1,12 @@
+// Reader-writer synchronization
+
+
+
+/*
+
+
+Output:
+
+
+*/
+

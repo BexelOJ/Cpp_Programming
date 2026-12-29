@@ -1,0 +1,12 @@
+// Timed locking
+
+
+
+/*
+
+
+Output:
+
+
+*/
+
