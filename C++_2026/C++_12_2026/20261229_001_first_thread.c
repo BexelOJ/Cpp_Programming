@@ -1,8 +1,10 @@
-// Creation, joining and multiple threads
+// Creation and joining of multiple threads
 
 #include <stdio.h>
 #include <pthread.h>
 #include <unistd.h>
+
+int a = 0;
 
 void* thread_function(void *arg)
 {
@@ -10,9 +12,8 @@ void* thread_function(void *arg)
 
     for (int i = 1; i <= 5; i++)
     {
-        printf("Thread %d: Count = %d\n",
-               thread_id, i);
-
+        printf("Thread %d: Count = %d\n", thread_id, i);
+        printf("    Value of a is %d\n", a++);
         sleep(1);
     }
 
@@ -28,11 +29,9 @@ int main(void)
 
     printf("Main thread started\n");
 
-    pthread_create(&thread1, NULL,
-                   thread_function, &id1);
+    pthread_create(&thread1, NULL, thread_function, &id1);
 
-    pthread_create(&thread2, NULL,
-                   thread_function, &id2);
+    pthread_create(&thread2, NULL, thread_function, &id2);
 
     pthread_join(thread1, NULL);
     pthread_join(thread2, NULL);

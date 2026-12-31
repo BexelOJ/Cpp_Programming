@@ -17,13 +17,9 @@ void *thread_function(void *arg)
     {
         printf("Thread %d: Count = %d\n", id, i);
         sleep(1);
-
-        if(i == 5){
-            printf("Thread %d calling pthread_exit()\n", id);
-        } 
     }
 
-//  printf("Thread %d calling pthread_exit()\n", id);
+    printf("Thread %d calling pthread_exit()\n", id);
 
     pthread_exit(NULL);
 }

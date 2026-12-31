@@ -14,8 +14,7 @@ void *thread_function(void *arg)
 
     for (int i = 1; i <= 5; i++)
     {
-        printf("Detached Thread %d: Count = %d\n",
-               id, i);
+        printf("Detached Thread %d: Count = %d\n", id, i);
 
         sleep(1);
     }
@@ -41,8 +40,7 @@ int main(void)
 
     if (result != 0)
     {
-        fprintf(stderr, "pthread_create: %s\n",
-                strerror(result));
+        fprintf(stderr, "pthread_create: %s\n", strerror(result));
         return 1;
     }
 
@@ -50,8 +48,7 @@ int main(void)
 
     if (result != 0)
     {
-        fprintf(stderr, "pthread_detach: %s\n",
-                strerror(result));
+        fprintf(stderr, "pthread_detach: %s\n", strerror(result));
         pthread_join(thread1, NULL);
         return 1;
     }
@@ -79,4 +76,6 @@ Output:
 
 
 */
+
+
 
