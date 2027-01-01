@@ -133,6 +133,16 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 1: TLS data address = 0x7fd644000880
+Thread 1: TLS value = 100
+Thread 1: Updated TLS value = 101
+Thread 2: TLS data address = 0x7fd644000880
+Thread 2: TLS value = 200
+Thread 2: Updated TLS value = 201
+Thread 3: TLS data address = 0x7fd644000880
+Thread 3: TLS value = 300
+Thread 3: Updated TLS value = 301
 
 */
+
 

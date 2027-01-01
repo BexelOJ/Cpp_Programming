@@ -162,6 +162,10 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Worker Thread ID: 1
+Scheduling Policy: SCHED_OTHER
+Scheduling Priority: 0
 
 */
+
 

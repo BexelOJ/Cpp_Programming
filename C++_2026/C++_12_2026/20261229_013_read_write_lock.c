@@ -156,6 +156,16 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Reader 1: Reading shared_data = 100
+Reader 2: Reading shared_data = 100
+Reader 3: Reading shared_data = 100
+Reader 1: Finished reading.
+Reader 2: Finished reading.
+Reader 3: Finished reading.
+Writer: Acquired write lock.
+Writer: Updated shared_data = 200
+Writer: Finished writing.
 
 */
+
 

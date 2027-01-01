@@ -1,4 +1,3 @@
-
 /*
  * File: 20261229_005_thread_return_value.c
  * Topic: Returning values from POSIX threads
@@ -76,6 +75,9 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Worker: Calculated square = 100
+Main: Received result = 100
 
 */
+
 

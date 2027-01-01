@@ -104,6 +104,15 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Worker: Thread started.
+Worker: Performing task...
+Worker: Performing task...
+Worker: Performing task...
+
+Main: Requesting worker cancellation.
+Main: Worker thread was cancelled.
+Main: Program completed.
 
 */
+
 

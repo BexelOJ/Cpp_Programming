@@ -90,6 +90,21 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Worker: Thread started. TID = 138969178175168
+Worker: Performing task...
+Worker: Performing task...
+Worker: Performing task...
+
+Main: Sending SIGUSR1 to worker thread.
+
+Worker: Received signal 10
+Worker: Performing task...
+Worker: Performing task...
+
+Main: Cancelling worker thread.
+Worker: Performing task...
+Main: Program completed.
 
 */
+
 

@@ -43,6 +43,7 @@ int main(void)
 
 /*
 gcc -Wall -Wextra -pthread 20261229_001_first_thread.c -o 001_first_thread
+
 ./001_first_thread
 
 

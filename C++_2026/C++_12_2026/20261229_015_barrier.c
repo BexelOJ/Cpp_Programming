@@ -110,6 +110,19 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 1: Starting preparation...
+Thread 3: Starting preparation...
+Thread 2: Starting preparation...
+Thread 1: Preparation completed. Waiting at barrier.
+Thread 2: Preparation completed. Waiting at barrier.
+Thread 3: Preparation completed. Waiting at barrier.
+
+All threads reached the barrier.
+Thread 3: Performing serial operation.
+Thread 3: Continuing execution.
+Thread 2: Continuing execution.
+Thread 1: Continuing execution.
 
 */
+
 

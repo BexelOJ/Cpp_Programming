@@ -103,6 +103,11 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Consumer: Waiting for data...
+Producer: Preparing data...
+Producer: Data is ready. Signalling consumer.
+Consumer: Received data = 100
 
 */
+
 

@@ -112,6 +112,12 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 3 completed
+Thread 1 completed
+Thread 2 completed
+
+Final counter value: 300000
 
 */
+
 

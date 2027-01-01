@@ -89,6 +89,15 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 1: Waiting for semaphore...
+Thread 1: Acquired semaphore.
+Thread 2: Waiting for semaphore...
+Thread 1: Using shared resource...
+Thread 1: Releasing semaphore.
+Thread 2: Acquired semaphore.
+Thread 2: Using shared resource...
+Thread 2: Releasing semaphore.
 
 */
+
 

@@ -99,6 +99,21 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 1: Started.
+
+Initializing shared resource...
+Shared resource initialized.
+
+Thread 1: Using shared_resource = 100
+Thread 4: Started.
+Thread 4: Using shared_resource = 100
+Thread 2: Started.
+Thread 2: Using shared_resource = 100
+Thread 3: Started.
+Thread 3: Using shared_resource = 100
+
+Main: All threads completed.
 
 */
+
 

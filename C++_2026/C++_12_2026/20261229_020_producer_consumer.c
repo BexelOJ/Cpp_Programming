@@ -150,6 +150,29 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Producer: Produced item 1 at position 0
+Consumer: Consumed item 1 from position 0
+Producer: Produced item 2 at position 1
+Consumer: Consumed item 2 from position 1
+Producer: Produced item 3 at position 2
+Producer: Produced item 4 at position 3
+Consumer: Consumed item 3 from position 2
+Producer: Produced item 5 at position 4
+Producer: Produced item 6 at position 0
+Consumer: Consumed item 4 from position 3
+Producer: Produced item 7 at position 1
+Producer: Produced item 8 at position 2
+Consumer: Consumed item 5 from position 4
+Producer: Produced item 9 at position 3
+Producer: Produced item 10 at position 4
+Consumer: Consumed item 6 from position 0
+Consumer: Consumed item 7 from position 1
+Consumer: Consumed item 8 from position 2
+Consumer: Consumed item 9 from position 3
+Consumer: Consumed item 10 from position 4
+
+Main: Producer-Consumer operation completed.
 
 */
+
 

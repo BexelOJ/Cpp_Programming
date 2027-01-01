@@ -89,6 +89,15 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Thread 2 completed
+Thread 1 completed
+Thread 5 completed
+Thread 3 completed
+Thread 4 completed
+
+Expected counter value: 5000000
+Actual counter value:   3558489
 
 */
+
 

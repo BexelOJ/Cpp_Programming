@@ -51,6 +51,8 @@ int main(void)
 /*
 gcc -Wall -Wextra -pthread 20261229_002_thread_exit.c -o 002_thread_exit
 
+./002_thread_exit
+
 Output:
 
 Main thread started

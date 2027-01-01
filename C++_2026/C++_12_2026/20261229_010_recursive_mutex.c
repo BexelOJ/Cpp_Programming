@@ -143,6 +143,11 @@ gcc -Wall -Wextra -pthread \
 
 Output:
 
+Inside function_a()
+Inside function_b()
+Inside function_c()
+Main: Recursive mutex destroyed
 
 */
+
 

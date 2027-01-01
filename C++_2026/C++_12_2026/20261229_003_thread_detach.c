@@ -70,10 +70,20 @@ int main(void)
 
 /*
 gcc -Wall -Wextra -pthread 20261229_003_thread_detach.c -o 003_thread_detach
+
 ./003_thread_detach
 
 Output:
 
+Main thread started
+Thread detached successfully
+Main Thread: Count = 1
+Detached Thread 1: Count = 1
+Main Thread: Count = 2
+Detached Thread 1: Count = 2
+Main Thread: Count = 3
+Detached Thread 1: Count = 3
+Main thread completed
 
 */
 
